@@ -5,6 +5,20 @@ repo: https://github.com/Aura4G/sudokrazy
 tags: ["Videogame", "C++", "OpenGL", "SFML"]
 ---
 
+# 24/08/2026 UPDATE
+
+I have picked this project back up! I'll be updating this page with more screenshots, details, and (hopefully sooner than later) a link to the game's release!!!
+
+I'm excited to see where I take the rest of this game's development. The fact I jumped back in so seamlessly after 10 months of radio silence just speaks to how much fun and investment I felt making this cute lil project.
+
+In terms of where I'm at with the development of the game, the shop now works! You can purchase hints to use in sudoku games, as well as background themes!
+
+The background themes, as well as much of the drawn screen elements, were created by Rodeo Ghost, a rather enigmatic artist I've been following for some time now. I was over the moon when they agreed to do the art for my game :)
+
+![outside](../../assets/images/projects/sudokrazy/outside.png)
+
+# Original Post
+
 ## What's Sudokrazy?
 
 Sudokrazy is a **sudoku game written in C++,** using the Simple Fast Multimedia Library (SFML) as the API for which I present onscreen elements.
@@ -50,3 +64,11 @@ Honestly there's not a whole lot left to do. I dusted off the **trello board** f
 - New music potentially? **Can put the MPK mini I got to good use hehehe**
 
 I see bright things for the future of sudokrazy! Maybe it'll a cheap or free lil bit of fun you can get on itch.io or something. But for now, muse at the repo!
+
+## A couple of screenshots
+
+![home](../../assets/images/projects/sudokrazy/home.png)
+
+![medium](../../assets/images/projects/sudokrazy/medium.png)
+
+![settings](../../assets/images/projects/sudokrazy/settings.png)
