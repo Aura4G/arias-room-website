@@ -1,6 +1,6 @@
 ---
 title: "Don't be a complacent coder!!"
-description: "Speaking on the eye-opening feeling of coming back to old code having learn more as a programmer."
+description: "Speaking on the eye-opening feeling of coming back to old code having learnt more as a programmer."
 pubDate: 2026-08-29
 tags: ["Tech", "C++", "Discussion"]
 ---
