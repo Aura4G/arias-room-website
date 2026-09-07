@@ -5,6 +5,14 @@ repo: https://github.com/Aura4G/sudokrazy
 tags: ["Videogame", "C++", "OpenGL", "SFML"]
 ---
 
+# TRAILERS
+
+## Announcement Trailer
+
+<iframe width=100% height="400" src="https://www.youtube.com/embed/JKUUjOIiKNk?si=q15arZw1Zlk6bdFs" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen class="mb-8"></iframe>
+
+Click <a href="https://www.youtube.com/watch?v=JKUUjOIiKNk" target="_blank" rel="noopener noreferrer" class="text-blue-600">here</a> if the embedded video doesn't work.
+
 # 24/08/2026 UPDATE
 
 I have picked this project back up! I'll be updating this page with more screenshots, details, and (hopefully sooner than later) a link to the game's release!!!
