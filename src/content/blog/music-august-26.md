@@ -21,7 +21,7 @@ I try to keep it one song per artist with these little recaps!
 
 **Palaces** - Lupe Fiasco
 
-**Bomb** - Freddie Gibbs, Raekwon
+**Bomb** - Freddie Gibbs, Madlib, Raekwon
 
 **TASTE** - Lil Tecca
 
