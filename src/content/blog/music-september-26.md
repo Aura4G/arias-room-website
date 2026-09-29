@@ -1,7 +1,7 @@
 ---
 title: "My September 2026 playlist"
 description: "Some songs I've been keeping in tight rotation this past month"
-pubDate: 2026-08-24
+pubDate: 2026-09-29
 tags: ["Music"]
 ---
 
